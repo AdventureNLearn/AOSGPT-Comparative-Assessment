@@ -13,7 +13,7 @@ Summarize your overall view of the assessment's quality and conclusions.
 What is well-supported, carefully reasoned, or especially useful?
 
 ## 3. Material errors or omissions
-Identify specific claims or reasoning you believe are incorrect, incomplete, or overstated. Cite the public packet section.
+Identify specific claims or reasoning you believe are incorrect, incomplete, or overstated. Cite the public packet section. Classify each point as a factual correction, interpretive disagreement, or recommendation.
 
 ## 4. Exercise 1
 - Are the eight claim assessments defensible?
