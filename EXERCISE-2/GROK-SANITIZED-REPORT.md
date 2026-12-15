@@ -47,6 +47,6 @@ Grok described the snapshot as a documentation-only governance and contributor-p
 
 ## Limitations
 
-Grok did not read every large integration and validation file line by line. Its attempted automated link check was faulty and discarded; link health was therefore left UNKNOWN. No tests, builds, schema validation, or live GitHub settings checks were performed for this exercise.
+Grok did not read every large integration and validation file line by line. An automated link-check attempt was made but discarded as unreliable. No reliable link-validation result was established, so link health remained UNKNOWN. No tests, builds, schema validation, or live GitHub settings checks were performed for this exercise.
 
 This sanitized report omits private repository paths, commit hashes, local machine details, branch and pull-request references, and internal operational context. It is a derivative summary, not the original report.
