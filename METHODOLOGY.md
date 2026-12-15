@@ -38,7 +38,7 @@ The audit asked each contributor to:
 
 One contributor's local clone was initially behind the requested snapshot. The Owner explicitly authorized a fetch to make the exact target available; the contributor then confirmed the target before beginning the audit. The other contributor's checkout was already at the target. Both reported verifying the same target snapshot before inspection.
 
-No tests, builds, schema validation, or automated link validation were run as part of this exercise. The task was a read-only inspection.
+No tests, builds, or schema-validation runs were completed. No reliable, reproducible automated link-validation result was established. The task was a read-only inspection.
 
 ## Evidence vocabulary
 
