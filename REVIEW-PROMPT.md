@@ -35,6 +35,7 @@ Address:
 - Do not treat this exercise as authorization to change the private project.
 - Clearly distinguish direct observations, inferences, assumptions, and unknowns.
 - Do not present a sanitized summary as if it were the full private source evidence.
+- Your evaluation is limited to the public packet. You may assess the defensibility of the published scores and reasoning, but do not imply that you independently reproduced the original evaluation from complete contributor submissions.
 
 ## Required output
 
