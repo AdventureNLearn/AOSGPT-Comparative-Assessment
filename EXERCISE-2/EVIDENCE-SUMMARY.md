@@ -37,7 +37,7 @@ The two reports independently reached the conclusion that the inspected snapshot
 | Changelog and release records | Did not reflect several later documented developments. | Historical documentation lagged repository contents. |
 | Repository index | Listed only part of the top-level structure. | Discoverability and index completeness were deficient. |
 
-These are paraphrased evidence summaries, not verbatim extracts or independently revalidated source documents.
+These are paraphrased evidence summaries, not verbatim extracts or independently revalidated source documents. Public reviewers can assess the consistency and quality of the published summaries and reasoning, but cannot independently verify every underlying repository observation without the private source tree.
 
 ## Shared conclusions
 
