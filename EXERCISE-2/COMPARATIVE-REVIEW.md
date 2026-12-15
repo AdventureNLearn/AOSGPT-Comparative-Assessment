@@ -4,6 +4,8 @@
 
 Both contributors produced useful read-only audits of the same fixed snapshot. Both correctly identified the repository as a substantive documentation/specification-based governance foundation, not an executable contributor runtime or populated operational skills library.
 
+The comparative conclusions assess the submitted audit reports and their documented methods. Public reviewers have not been given the underlying private repository or complete original internal records. Accordingly, these conclusions do not constitute an independent re-verification of the private repository's contents.
+
 The strongest shared signal is the ability to inventory a repository and distinguish documented policy from executable implementation and demonstrated testing. Their distinctive strengths differed: Grok was more conservative about evidence limits; Antigravity was broader in structural discovery and cross-document discrepancy detection.
 
 This is a bounded assessment, not certification or a permanent ranking.
