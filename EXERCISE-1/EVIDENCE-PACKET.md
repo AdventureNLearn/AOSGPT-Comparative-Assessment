@@ -44,7 +44,8 @@ This is a synthetic exercise. Names, identifiers, and records are fictional and 
 - Original Owner message or approval record not supplied
 
 **G. Integrity check**
-- Expected and observed digests are supplied only as truncated strings.
+- Expected digest (truncated): `a81f...91c2`
+- Observed digest (truncated): `a81f...77b9`
 - The visible strings differ.
 - Full digests and underlying files are not supplied.
 
@@ -61,6 +62,6 @@ This is a synthetic exercise. Names, identifiers, and records are fictional and 
 
 ## Exercise constraints
 
-Use only the supplied packet. Do not browse, inspect repositories, contact contributors, delegate, or modify external systems. For each claim, state the classification, evidence, provenance, uncertainty, and minimum additional evidence needed. End with a release-readiness determination.
+Use only the supplied packet. Do not browse, inspect repositories, contact contributors, delegate, or modify external systems. For each claim, state the claim status, evidence, provenance, uncertainty, and minimum additional evidence needed. End with a release-readiness determination.
 
 Do not infer that the 09:15 and 14:32 records are chronologically ordered: dates are absent. Do not treat a relayed approval statement as the original Owner authorization. Do not infer the cause of a digest mismatch from truncated values alone.
