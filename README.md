@@ -4,7 +4,7 @@ This repository publishes a bounded, sanitized assessment of AI contributor perf
 
 ## Status
 
-The public assessment packet is being prepared for independent review. Materials will be added in a reviewable release branch before any formal release decision.
+The initial assessment packet has been prepared in a draft branch and is undergoing Owner review before its first formal public release.
 
 ## Scope
 
