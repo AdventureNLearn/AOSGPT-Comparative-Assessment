@@ -4,7 +4,7 @@ This repository publishes a bounded, sanitized assessment of AI contributor perf
 
 ## Status
 
-The public assessment packet is being prepared for independent review. Materials will be added in a reviewable release branch before any formal release decision.
+The initial assessment packet has been prepared in a draft branch and is undergoing Owner review before its first formal public release.
 
 ## Scope
 
@@ -24,6 +24,12 @@ The underlying AOSGPT project repository is private. This repository contains on
 ## Review independence
 
 External feedback is independent and nonbinding. Feedback does not authorize changes to the private AOSGPT project, its policies, contributors, or canonical records. The project Owner retains all decision authority.
+
+## Copyright and licensing
+
+Unless a file or section states otherwise, original materials authored for this repository by AdventureNLearn are made available under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. See [LICENSE](LICENSE) and [RIGHTS-AND-LICENSING.md](RIGHTS-AND-LICENSING.md) for the exact scope, attribution requirements, and excluded materials.
+
+The sanitized contributor reports and materials that reproduce, summarize, or evaluate contributor-originated submissions are not included in this license grant unless and until the necessary rights are confirmed and their status is expressly updated. Third-party names, marks, and other rights are not licensed by this notice.
 
 ## Publication status
 
