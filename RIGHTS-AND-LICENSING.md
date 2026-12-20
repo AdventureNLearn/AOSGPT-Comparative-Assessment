@@ -6,21 +6,19 @@ AdventureNLearn retains ownership of original materials authored for this reposi
 
 ## Selected license
 
-The selected license for eligible original repository materials is the Creative Commons Attribution 4.0 International license (CC BY 4.0):
+The current license for eligible original repository materials is [MITNC-1.0](LICENSE) (LicenseRef-MITNC-1.0). MITNC-1.0 applies only to eligible original material authored by AdventureNLearn, subject to the exclusions in RIGHTS-AND-LICENSING.md. Previously granted CC BY 4.0 rights remain valid; this change does not impose additional restrictions on those grants. Third-party rights remain unaffected.
 
-https://creativecommons.org/licenses/by/4.0/
+Historical license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Existing recipients retain its permissions and attribution obligations.
 
-For materials within its scope, users may share and adapt the material, including commercially, provided they give appropriate attribution, link to the license, indicate whether changes were made, and do not imply endorsement. See the license legal code for the complete terms.
+Suggested attribution for new MITNC-1.0 grants:
 
-Suggested attribution:
-
-> AdventureNLearn, *Independent AI Contributor Assessment*, 2026. Licensed under CC BY 4.0.
+> AdventureNLearn, *Independent AI Contributor Assessment*, 2026. Licensed under MITNC-1.0.
 
 ## Scope and exclusions
 
-The CC BY 4.0 grant applies only to original materials authored for this repository by AdventureNLearn, and only to the extent AdventureNLearn holds the rights necessary to grant that license.
+The current MITNC-1.0 grant and historical CC BY 4.0 grant apply only to original materials authored for this repository by AdventureNLearn, and only to the extent AdventureNLearn holds the rights necessary to grant that license.
 
-The following materials are expressly excluded from the current CC BY 4.0 grant because they reproduce, summarize, or evaluate contributor-originated submissions. Their inclusion in this public repository does not itself establish that AdventureNLearn holds all rights needed to relicense the underlying material:
+The following materials are expressly excluded from both the current MITNC-1.0 grant and the historical CC BY 4.0 grant because they reproduce, summarize, or evaluate contributor-originated submissions. Their inclusion in this public repository does not itself establish that AdventureNLearn holds all rights needed to relicense the underlying material:
 
 - `EXERCISE-2/GROK-SANITIZED-REPORT.md`
 - `EXERCISE-2/ANTIGRAVITY-SANITIZED-REPORT.md`
@@ -34,7 +32,7 @@ Third-party material, names, logos, trademarks, and other protected rights are e
 
 ## Attribution and changes
 
-For eligible CC BY 4.0 material, attribution should identify AdventureNLearn as the creator, identify the material and source repository, link to CC BY 4.0, and indicate modifications. Attribution must not imply endorsement.
+For material used under the historical CC BY 4.0 grant, attribution should identify AdventureNLearn as the creator, identify the material and source repository, link to CC BY 4.0, and indicate modifications. Attribution must not imply endorsement.
 
 ## No implied endorsement or authority
 
